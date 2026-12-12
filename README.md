@@ -16,4 +16,4 @@ Source: GESIS, https://search.gesis.org/research_data/ZA7503?lang=en (doi: 10.42
 - `religion code.R`: analysis code
 - `results.pdf`: tables with cohorts
 - `Losing my religion.pdf`: claim checked against a source
- `AI Log`: https://claude.ai/share/1a4ebf8f-6f6b-454c-91d0-9a4c42591e5e
+- `AI Log`: https://claude.ai/share/1a4ebf8f-6f6b-454c-91d0-9a4c42591e5e
